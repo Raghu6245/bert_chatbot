@@ -1,0 +1,196 @@
+2025-08-22 16:20:44,758 INFO Saving form data for user: raghu
+2025-08-22 16:20:44,766 INFO Json file created: generated_files/raghu_data_20250822_162044.json
+2025-08-22 16:20:44,854 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-22 16:20:44,953 INFO Excel file created: generated_files/raghu_data_20250822_162044.xlsx
+2025-08-24 18:02:33,424 INFO Saving form data for user: raghu
+2025-08-24 18:02:33,429 INFO Json file created: generated_files/raghu_data_20250824_180233.json
+2025-08-24 18:02:33,469 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:02:33,580 INFO Excel file created: generated_files/raghu_data_20250824_180233.xlsx
+2025-08-24 18:09:21,831 INFO Saving form data for user: shiva
+2025-08-24 18:09:21,844 INFO Json file created: generated_files/shiva_data_20250824_180921.json
+2025-08-24 18:09:21,863 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:09:21,941 INFO Excel file created: generated_files/shiva_data_20250824_180921.xlsx
+2025-08-24 18:35:06,623 INFO Saving form data for user: sai
+2025-08-24 18:35:06,635 INFO Json file created: generated_files/sai_data_20250824_183506.json
+2025-08-24 18:35:06,674 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:35:20,519 INFO Saving form data for user: sai
+2025-08-24 18:35:20,534 INFO Json file created: generated_files/sai_data_20250824_183520.json
+2025-08-24 18:35:20,538 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:38:07,041 INFO Saving form data for user: sai
+2025-08-24 18:38:07,048 INFO Json file created: generated_files/sai_data_20250824_183807.json
+2025-08-24 18:38:07,049 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:38:16,266 INFO Saving form data for user: sai
+2025-08-24 18:38:16,268 INFO Json file created: generated_files/sai_data_20250824_183816.json
+2025-08-24 18:38:16,270 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:39:25,396 INFO Saving form data for user: test
+2025-08-24 18:39:25,399 INFO Json file created: generated_files/test_data_20250824_183925.json
+2025-08-24 18:39:25,669 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:39:25,727 INFO Excel file created: generated_files/test_data_20250824_183925.xlsx
+2025-08-24 18:40:22,384 INFO Saving form data for user: testuser
+2025-08-24 18:40:22,387 INFO Json file created: generated_files/testuser_data_20250824_184022.json
+2025-08-24 18:40:22,398 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:40:22,520 INFO Excel file created: generated_files/testuser_data_20250824_184022.xlsx
+2025-08-24 18:42:12,665 INFO Saving form data for user: testuser
+2025-08-24 18:42:12,667 INFO Json file created: generated_files/testuser_data_20250824_184212.json
+2025-08-24 18:42:12,681 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-24 18:43:46,494 INFO Saving form data for user: testuser
+2025-08-24 18:43:46,495 INFO Json file created: generated_files/testuser_data_20250824_184346.json
+2025-08-24 18:43:46,508 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-25 20:57:32,511 INFO Saving form data for user: pranay
+2025-08-25 20:57:32,522 INFO Json file created: generated_files/pranay_data_20250825_205732.json
+2025-08-25 20:57:32,573 INFO Posted Json to Rest API. Status: None, Request ID: None
+2025-08-25 21:10:20,101 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:10:20,101 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:10:22,246 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:10:24,828 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:10:24,829 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:13:25,798 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:13:25,798 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:13:25,799 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:13:25,799 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:13:27,649 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-25 21:13:27,660 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:13:29,919 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:13:29,919 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:13:32,353 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:13:32,353 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:13:33,843 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-25 21:17:05,536 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:17:05,536 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:17:07,595 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:17:09,479 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:17:09,480 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:17:25,635 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:17:25,636 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:17:27,213 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:17:27,213 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:17:27,475 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:17:27,856 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:17:27,856 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:17:29,014 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:17:29,304 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:17:29,304 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:18:12,679 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,236 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,259 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,281 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,304 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,326 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,366 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,390 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,412 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,436 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,459 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,481 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,505 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:13,528 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:28,872 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:28,911 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:28,933 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:28,956 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:28,978 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,000 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,021 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,044 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,065 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,087 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,111 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,135 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,159 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:18:29,181 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:23:57,155 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:23:57,156 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:23:59,220 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:24:01,447 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:24:01,457 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:24:02,544 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:24:02,544 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:24:02,705 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:24:02,705 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:24:04,980 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:24:04,980 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-25 21:24:05,550 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:24:05,551 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:24:05,741 - chatbot - INFO - spaCy model loaded successfully
+2025-08-25 21:24:05,741 - chatbot - INFO - BERT models initialized successfully
+2025-08-25 21:24:56,852 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,045 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,070 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,094 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,119 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,145 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,192 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,223 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,251 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,280 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,311 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,342 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,371 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:24:57,396 - chatbot - ERROR - Error calculating similarity: Numpy is not available
+2025-08-25 21:28:54,078 - root - INFO - Data saved to: /Users/raghuvarun/Desktop/Projects/Github/nlp_bert/bert_chatbot/generated_files/sai_data_20250825_212854.json
+2025-08-25 21:36:38,797 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:36:38,798 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:36:38,951 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-25 21:36:38,952 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-25 21:36:40,430 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-25 21:36:40,448 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-26 10:54:40,268 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-26 10:54:40,268 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-26 10:54:40,356 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-26 10:54:40,356 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-26 10:54:40,358 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-26 10:54:40,358 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-26 10:54:42,571 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-26 10:54:42,572 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-26 10:54:42,572 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-26 10:54:45,974 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-26 10:54:45,974 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-26 10:54:47,844 - chatbot - ERROR - Error initializing models: Cannot copy out of meta tensor; no data!
+2025-08-26 10:56:58,727 - root - INFO - Data saved to: /Users/raghuvarun/Desktop/Projects/Github/nlp_bert/bert_chatbot/generated_files/renato_data_20250826_105658.json
+2025-08-26 15:53:35,175 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-26 15:53:54,201 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-26 15:54:41,801 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-08-26 15:54:41,802 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-26 15:54:43,228 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-26 15:54:48,301 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-26 15:54:48,303 - chatbot - WARNING - spaCy model not available
+2025-08-26 15:54:48,304 - chatbot - INFO - BERT models initialized successfully
+2025-08-26 15:56:20,153 - root - INFO - Data saved to: C:\Users\pranayteja\Desktop\bert_chatbot\bert_chatbot\generated_files\sai_data_20250826_155620.json
+2025-08-26 16:02:36,653 - root - INFO - Data saved to: C:\Users\pranayteja\Desktop\bert_chatbot\bert_chatbot\generated_files\manager_data_20250826_160236.json
+2025-08-28 11:59:21,726 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-08-28 11:59:21,727 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-28 11:59:23,110 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-28 11:59:23,112 - chatbot - WARNING - spaCy model not available
+2025-08-28 11:59:23,113 - chatbot - INFO - BERT models initialized successfully
+2025-08-28 12:02:05,266 - root - INFO - Data saved to: C:\Users\pranayteja\Desktop\bert_chatbot\bert_chatbot\generated_files\sai_data_20250828_120205.json
+2025-08-29 08:26:38,531 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-08-29 08:26:38,534 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 08:26:40,253 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-29 08:26:40,255 - chatbot - WARNING - spaCy model not available
+2025-08-29 08:26:40,256 - chatbot - INFO - BERT models initialized successfully
+2025-08-29 10:11:43,121 - root - INFO - Data saved to: C:\Users\pranayteja\Desktop\bert_chatbot\bert_chatbot\generated_files\krishna_data_20250829_101143.json
+2025-08-29 14:17:57,667 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-08-29 14:17:57,668 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-29 14:17:59,726 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-08-29 14:17:59,728 - chatbot - WARNING - spaCy model not available
+2025-08-29 14:17:59,729 - chatbot - INFO - BERT models initialized successfully
+2025-09-14 15:16:26,002 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-14 15:16:26,007 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-14 15:16:28,120 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-09-14 15:16:28,122 - chatbot - WARNING - spaCy model not available
+2025-09-14 15:16:28,123 - chatbot - INFO - BERT models initialized successfully
+2025-09-14 15:19:00,594 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-14 15:19:00,598 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-14 15:19:02,248 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-09-14 15:19:02,250 - chatbot - WARNING - spaCy model not available
+2025-09-14 15:19:02,251 - chatbot - INFO - BERT models initialized successfully
+2025-09-14 15:22:49,910 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-14 15:22:49,913 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-14 15:22:51,601 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-09-14 15:22:51,613 - chatbot - WARNING - spaCy model not available
+2025-09-14 15:22:51,615 - chatbot - INFO - BERT models initialized successfully
+2025-09-14 15:24:18,517 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-14 15:24:18,518 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-14 15:24:20,322 - chatbot - INFO - Sentence transformer model loaded successfully
+2025-09-14 15:24:20,328 - chatbot - WARNING - spaCy model not available
+2025-09-14 15:24:20,333 - chatbot - INFO - BERT models initialized successfully

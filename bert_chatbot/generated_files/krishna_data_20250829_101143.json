@@ -1,0 +1,26 @@
+{
+  "username": "krishna",
+  "numberOfRecords": 151,
+  "enrollmentCode": {
+    "FEPOC Standard-Self Only": 100
+  },
+  "effectiveDate": "2024-01-01",
+  "memberAge": {
+    "OVER65": {
+      "percentage": 100
+    }
+  },
+  "childType": {},
+  "spouseAge": {},
+  "optionalEntries": {},
+  "countryList": {},
+  "cityZip": {},
+  "state_percentages": {
+    "CA": 40,
+    "TX": 60
+  },
+  "gender_percentages": {
+    "Male": 100
+  },
+  "state_default": "OS"
+}
