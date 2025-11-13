@@ -16,8 +16,8 @@ import os
 current_dir = os.path.dirname(os.path.abspath(__file__))
 sys.path.append(current_dir)
 
-# Import the chatbot UI
-from chatbot_ui import render_bert_chatbot
+# Import the enhanced chatbot UI
+from chatbot_ui import render_enhanced_bert_chatbot
 
 def main():
     """Main function to launch the BERT chatbot."""
@@ -80,8 +80,8 @@ def main():
     </style>
     """, unsafe_allow_html=True)
     
-    # Render the chatbot
-    render_bert_chatbot()
+        # Render the enhanced chatbot interface
+    render_enhanced_bert_chatbot()
 
 if __name__ == "__main__":
     main()

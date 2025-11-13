@@ -26,28 +26,48 @@ STATE_MAPPINGS = {
     "ca": "CA", "ny": "NY", "tx": "TX", "fl": "FL", "va": "VA", "ga": "GA",
     "pa": "PA", "oh": "OH", "il": "IL", "mi": "MI", "nc": "NC", "nj": "NJ",
     # Overseas
-    "overseas": "OS", "international": "OS", "foreign": "OS", "other": "OS"
+    "overseas": "OS"
 }
 
 # Enrollment mappings
 ENROLLMENT_MAP = {
     "FEPOC Standard-Self Only": "104",
-    "FEPOC Standard-Self + Family": "105", 
+    "FEPOC Standard-Self + Family": "105",
     "FEPOC Standard-Self + 1": "106",
     "FEPOC Basic-Self Only": "111",
     "FEPOC Basic-Self + Family": "112",
     "FEPOC Basic-Self + 1": "113",
-    "FEHB Blue Cross Basic": "101",
-    "FEHB Blue Cross Standard": "102",
-    "FEHB High Option": "201",
-    "FEHB Standard Option": "202",
-    "GEHA High": "301",
-    "GEHA Standard": "302",
-    "Kaiser High": "401",
-    "Kaiser Standard": "402"
+    "FEPOC BlueFocus-Self Only": "131",
+    "FEPOC BlueFocus-Self + Family": "132",
+    "FEPOC BlueFocus-Self + 1": "133",
+    "USPS Basic Self Only": "33A",
+    "USPS Basic Self + 1": "33C",
+    "USPS Basic Self + Family": "33B",
+    "USPS Blue Focus Self Only": "35A",
+    "USPS Blue Focus Self + 1": "35C",
+    "USPS Blue Focus Self + Family": "35B",
+    "USPS Standard Self Only": "33D",
+    "USPS Standard Self + 1": "33F",
+    "USPS Standard Self + Family": "33E",
 }
 
 ALL_ENROLLMENT_TYPES = list(ENROLLMENT_MAP.keys())
+
+# Country mappings
+COUNTRY_MAPPINGS = {
+    "united states": "US",
+    "usa": "US", 
+    "us": "US",
+    "united kingdom": "GB",
+    "uk": "GB",
+    "gb": "GB",
+    "canada": "CA",
+    "ca": "CA"
+}
+
+COUNTRY_OPTIONS = ["US", "GB", "CA"]
+
+MEMBER_AGE_TYPES = ["MALE", "FEMALE", "EMPTY"]
 
 # Child type constants
 ALL_CHILD_TYPES = [
@@ -55,25 +75,19 @@ ALL_CHILD_TYPES = [
     "CHILD_MINOR", 
     "CHILD_MAJOR", 
     "CHILD_UNDER_13", 
-    "CHILD_OVER_13"
+    "CHILD_OVER_13",
+    "EMPTY"
 ]
 
 # Spouse age options
-SPOUSE_AGE_OPTIONS = ["SPOUSE_UNDER65", "SPOUSE_OVER65"]
+SPOUSE_AGE_OPTIONS = ["SPOUSE_UNDER65", "SPOUSE_OVER65", "EMPTY"]
 
-# Country options
-COUNTRY_OPTIONS = [
-    "US", "GB", "CA", "AU", "DE", "FR", "IT", "ES", "NL", "BE",
-    "IL", "ZA", "IQ", "AF", "IN", "CN", "JP", "KR", "BR", "MX",
-    "RU", "UA", "PL", "SE", "NO", "DK", "FI", "AT", "CH", "ZW"
-]
 
 # Natural language mappings
 CHILD_TYPE_MAPPINGS = {
     "newborn": "CHILD_NEW_BORN",
     "new born": "CHILD_NEW_BORN", 
     "baby": "CHILD_NEW_BORN",
-    "infant": "CHILD_NEW_BORN",
     "minor": "CHILD_MINOR",
     "minor child": "CHILD_MINOR",
     "major": "CHILD_MAJOR",
@@ -91,110 +105,108 @@ CHILD_TYPE_MAPPINGS = {
 SPOUSE_AGE_MAPPINGS = {
     "spouse under 65": "SPOUSE_UNDER65",
     "spouse under65": "SPOUSE_UNDER65",
-    "younger spouse": "SPOUSE_UNDER65",
     "spouse below 65": "SPOUSE_UNDER65",
     "spouse over 65": "SPOUSE_OVER65",
     "spouse over65": "SPOUSE_OVER65",
-    "older spouse": "SPOUSE_OVER65",
     "spouse above 65": "SPOUSE_OVER65",
     "senior spouse": "SPOUSE_OVER65"
 }
 
-COUNTRY_MAPPINGS = {
-    "great britain": "GB",
-    "united kingdom": "GB",
-    "uk": "GB",
-    "britain": "GB",
-    "israel": "IL",
-    "south africa": "ZA",
-    "iraq": "IQ",
-    "afghanistan": "AF",
-    "australia": "AU",
-    "zimbabwe": "ZW"
-}
+
 
 # Default form data structure
 DEFAULT_FORM_DATA = {
-    "username": "",
-    "numberOfRecords": 1000,
-    "enrollmentCode": "",
-    "effectiveDate": "",
-    "memberAge": {},
-    "childType": {},
-    "spouseAge": {},
-    "optionalEntries": {},
-    "countryList": {},
-    "cityZip": {},
-    "state_percentages": {},
-    "gender_percentages": {"Male": 50, "Female": 50},
-    "state_default": "OS",
+  "userId": "",
+  "env": "",
+  "numberOfRecords": "",
+  "statePercentage": [],
+  "subscriberGender": [],
+  "enrollmentCode": [],
+  "memberAge": [],
+  "dependentAge": [],
+  "spouseAge": [],
+  "optionalEntries": []
 }
 
-# Conversation flow steps
+# Enhanced 7-step conversation flow per specification
 CONVERSATION_STEPS = [
     {
-        "key": "username",
-        "question": "Hi! I'm your AI assistant for generating synthetic data. What's your name?",
-        "required": True
+        "key": "username_and_records",
+        "question": "Hey! What's your name and how many records do you want to generate?",
+        "required": True,
+        "step": 1,
+        "extracts": ["username", "numberOfRecords"]
     },
     {
-        "key": "numberOfRecords", 
-        "question": "How many records would you like me to generate?",
-        "required": True
+        "key": "environment_usertype", 
+        "question": "Hey {username}! To proceed, I need the environment and user type you want to generate for.",
+        "required": True,
+        "step": 2,
+        "extracts": ["environment", "usertype"]
     },
     {
-        "key": "state_percentages",
-        "question": "Which states should I include and what percentages? (e.g., 'California 60%, Texas 40%')",
-        "required": True
+        "key": "detailed_specifications",
+        "question": "Hey {username}, to generate {numberOfRecords} records, please provide distributions for states, gender, enrollment type, and member age.",
+        "required": True,
+        "step": 3,
+        "extracts": ["states", "gender", "enrollment", "member_age"]
     },
     {
-        "key": "gender_percentages",
-        "question": "What gender distribution? (e.g., 'Male 60%, Female 40%')",
-        "required": False
+        "key": "family_details",
+        "question": "Based on your enrollment types, I need dependents and spouse details.",
+        "required": True,
+        "step": 4,
+        "extracts": ["dependents", "spouse"]
     },
     {
-        "key": "enrollmentCode",
-        "question": "What enrollment types do you need? (e.g., 'FEPOC Standard Family 70%, Basic Self Only 30%')",
-        "required": True
-    },
-    {
-        "key": "effectiveDate",
-        "question": "What's the effective date for this data? (e.g., '2024-01-01')",
-        "required": True
-    },
-    {
-        "key": "memberAge",
-        "question": "Any specific age distributions? (e.g., 'over 65: 30%, under 65: 70%')",
-        "required": False
-    },
-    {
-        "key": "childType",
-        "question": "Need child type data? (e.g., 'newborn 20%, minor 30%')",
-        "required": False
-    },
-    {
-        "key": "spouseAge", 
-        "question": "Spouse age distributions? (e.g., 'spouse under 65: 60%')",
-        "required": False
-    },
-    {
-        "key": "optionalEntries",
-        "question": "Any optional entries to include? (e.g., 'email yes, phone no')",
-        "required": False
-    },
-    {
-        "key": "countryList",
-        "question": "Include country data? (e.g., 'US yes, GB yes')",
-        "required": False
-    },
-    {
-        "key": "cityZip",
-        "question": "Need city/zip information? (e.g., 'New York 10001, Los Angeles 90210')",
-        "required": False
+        "key": "missing_information",
+        "question": "I'm missing details for {missing_fields}. Could you please provide that?",
+        "required": True,
+        "step": 5,
+        "extracts": ["missing_fields"]
     },
     {
         "key": "confirmation",
-        "question": "Great! I've collected all the information. Should I generate your synthetic data now?",
-        "required": True
+        "question": "Here's what I've got so far — does this look correct?\n\n{summary}\n\n✅ Yes — Proceed to submission\n🔄 Change — Modify fields",
+        "required": True,
+        "step": 6,
+        "extracts": ["confirmation_choice"]
+    },
+    {
+        "key": "edit_and_update",
+        "question": "Which field(s) would you like to modify? Please specify what you'd like to change.",
+        "required": False,
+        "step": 7,
+        "extracts": ["field_updates"]
+    },
+    {
+        "key": "final_submission",
+        "question": "✅ Success! Your request has been submitted and the JSON has been created.",
+        "required": True,
+        "step": 8,
+        "extracts": ["completion"]
     }
 ]
+
+# Enrollment hierarchy logic for dependency rules
+ENROLLMENT_HIERARCHY = {
+    "self_only": ["self only", "individual", "single"],
+    "self_plus_one": ["self + 1", "self+1", "self plus one", "couple"],
+    "self_family": ["self + family", "self+family", "family", "self plus family"]
+}
+
+# Enrollment dependency rules based on hierarchy
+ENROLLMENT_DEPENDENCY_RULES = {
+    "self_only": {
+        "dependents": "EMPTY",
+        "spouse": "EMPTY"
+    },
+    "self_plus_one": {
+        "dependents": "MANDATORY",
+        "spouse": "OPTIONAL"  # If missing, map to "EMPTY"
+    },
+    "self_family": {
+        "dependents": "MANDATORY", 
+        "spouse": "OPTIONAL"  # If missing, map to "EMPTY"
+    }
+}

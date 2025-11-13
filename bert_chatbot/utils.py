@@ -13,17 +13,24 @@ from typing import Dict, List, Optional, Any
 import logging
 
 
-def save_form_data_to_json(data: Dict[str, Any]) -> bool:
+def save_form_data_to_json(data: Dict[str, Any], filename: str = None) -> bool:
     """Save form data to JSON file in generated_files directory."""
     try:
         # Create generated_files directory if it doesn't exist
         output_dir = os.path.join(os.path.dirname(__file__), "generated_files")
         os.makedirs(output_dir, exist_ok=True)
         
-        username = data.get("username", "user")
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        filename = f"{username}_data_{timestamp}.json"
-        filepath = os.path.join(output_dir, filename)
+        # Use provided filename or generate one
+        if filename:
+            # Remove 'generated_files/' prefix if present
+            if filename.startswith("generated_files/"):
+                filename = filename.replace("generated_files/", "")
+            filepath = os.path.join(output_dir, filename)
+        else:
+            username = data.get("username", "user")
+            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            filename = f"{username}_data_{timestamp}.json"
+            filepath = os.path.join(output_dir, filename)
         
         # Save as JSON
         with open(filepath, 'w') as f:
@@ -37,12 +44,70 @@ def save_form_data_to_json(data: Dict[str, Any]) -> bool:
 
 
 def clean_username(username: str) -> str:
-    """Clean and validate username."""
+    """Clean and validate username - alphanumeric only, no spaces."""
     if not username:
         return ""
-    # Remove special characters and make lowercase
+    # Remove special characters and spaces, make lowercase
     clean_name = re.sub(r'[^a-zA-Z0-9]', '', username.lower())
     return clean_name if len(clean_name) >= 2 else ""
+
+
+def validate_username_format(username: str) -> Dict[str, Any]:
+    """
+    Validate username format and provide helpful feedback.
+    Only alphanumeric characters allowed, no spaces or special characters.
+    
+    Returns: {
+        "valid": bool,
+        "cleaned": str,
+        "needs_correction": bool,
+        "feedback_message": str
+    }
+    """
+    if not username:
+        return {
+            "valid": False,
+            "cleaned": "",
+            "needs_correction": True,
+            "feedback_message": "Username cannot be empty. Please provide your name using only letters and numbers."
+        }
+    
+    original = username.strip()
+    has_spaces = ' ' in original
+    has_special_chars = bool(re.search(r'[^a-zA-Z0-9\s]', original))
+    clean_version = re.sub(r'[^a-zA-Z0-9]', '', original.lower())
+    
+    # Check minimum length after cleaning
+    if len(clean_version) < 2:
+        return {
+            "valid": False,
+            "cleaned": clean_version,
+            "needs_correction": True,
+            "feedback_message": "Username must be at least 2 characters long using only letters and numbers. Please try again."
+        }
+    
+    # Check if cleaning was needed
+    if has_spaces or has_special_chars:
+        issues = []
+        if has_spaces:
+            issues.append("spaces")
+        if has_special_chars:
+            issues.append("special characters")
+        
+        return {
+            "valid": False,
+            "cleaned": clean_version,
+            "needs_correction": True,
+            "feedback_message": f"Username cannot contain {' and '.join(issues)}. Only letters and numbers are allowed. Please enter your name again (e.g., '{clean_version}' would work)."
+        }
+    
+    # Username is already valid
+    return {
+        "valid": True,
+        "cleaned": clean_version,
+        "needs_correction": False,
+        "feedback_message": f"Perfect! Username '{clean_version}' is valid."
+    }
 
 
 def extract_percentages(text: str) -> Dict[str, int]:
@@ -64,8 +129,14 @@ def extract_percentages(text: str) -> Dict[str, int]:
 
 
 def extract_numbers(text: str) -> List[int]:
-    """Extract all numbers from text."""
-    pattern = r'\d+'
+    """Extract all positive numbers from text, reject negative numbers."""
+    # First check for negative numbers - if found, return empty list
+    negative_pattern = r'-\s*\d+'
+    if re.search(negative_pattern, text):
+        return []  # Reject negative numbers
+    
+    # Only extract positive numbers
+    pattern = r'\b\d+\b'
     numbers = re.findall(pattern, text)
     return [int(num) for num in numbers]
 
@@ -145,28 +216,9 @@ def setup_logging(log_level: str = "INFO") -> None:
     )
 
 
-def merge_dicts(*dicts: Dict) -> Dict:
-    """Merge multiple dictionaries, with later dicts taking precedence."""
-    result = {}
-    for d in dicts:
-        if d:
-            result.update(d)
-    return result
 
 
-def extract_key_value_pairs(text: str, separators: List[str] = [':']) -> Dict[str, str]:
-    """Extract key-value pairs from text using various separators."""
-    pairs = {}
-    
-    for separator in separators:
-        # Pattern to match "key separator value"
-        pattern = f'([^{separator}]+?){separator}([^,;\\n]+)'
-        matches = re.findall(pattern, text)
-        
-        for key, value in matches:
-            key = key.strip().lower()
-            value = value.strip()
-            if key and value:
-                pairs[key] = value
-    
-    return pairs
+
+
+
+

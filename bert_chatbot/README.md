@@ -21,6 +21,7 @@ This directory contains a BERT-based chatbot implementation that can understand 
 ## Usage
 
 Run the chatbot:
+Activate venv using .venv\Scripts\Activate.ps1
 ```bash
 streamlit run chatbot_ui.py
 ```
